@@ -15,13 +15,11 @@
   <img src="./assets/sakura-divider.svg" width="100%" alt="" />
 </div>
 
-## 初めまして · Hajimemashite
+## はじめまして · Hajimemashite
 
-<div align="center">
-  <img src="./assets/sakura-whoami.svg" width="100%" alt="Hajimemashite: Ahmad Zakky Nurfauzan, Frontend and full-stack engineer in Bandung Barat, Indonesia, building in public with Java, JavaScript, HTML, Kotlin, Blade, and Python" />
-</div>
+I'm **Ahmad Zakky Nurfauzan**, a frontend and full-stack engineer based in **Bandung Barat, Indonesia**, currently building in public and always learning. I work across Java, JavaScript, HTML, Kotlin, Blade, and Python, guided by a simple goal: *make useful things, then make them delightful.*
 
-> Always learning, building in public, and open to meaningful collaborations.
+> Collaborations are welcome when they are meaningful.
 
 <div align="center">
   <img src="./assets/sakura-divider.svg" width="100%" alt="" />
@@ -31,15 +29,9 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,javascript,html,kotlin,python,php,cpp&perline=7&theme=dark" alt="Languages and tools: Java, JavaScript, HTML, Kotlin, Python, PHP, C++" />
-
-<br/>
-
-<img src="./assets/sakura-stack.svg" width="100%" alt="Engineering stack across Web and Frontend, Core and Mobile, and AI/ML and Automation" />
+<img src="./assets/sakura-stack.svg" width="100%" alt="Sakura Tech Stack across Web and Frontend, Core and Mobile, and AI/ML and Automation" />
 
 </div>
-
-<br/>
 
 <div align="center">
   <img src="./assets/sakura-divider.svg" width="100%" alt="" />
