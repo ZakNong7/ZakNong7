@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 282" width="920" height="282" role="img" aria-labelledby="whoami-title whoami-desc">
+  <title id="whoami-title">Hajimemashite - Ahmad Zakky Nurfauzan Developer Profile</title>
+  <desc id="whoami-desc">TypeScript developer profile for Ahmad Zakky Nurfauzan: Frontend and full-stack engineer in Bandung Barat, Indonesia, building in public with Java, JavaScript, HTML, Kotlin, Blade, and Python. Mantra: Make useful things, then make them delightful.</desc>
+
+  <defs>
+    <linearGradient id="w-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9FB" />
+      <stop offset="60%" stop-color="#FCEEF3" />
+      <stop offset="100%" stop-color="#F7E3EB" />
+    </linearGradient>
+    <clipPath id="w-clip">
+      <rect width="920" height="282" rx="16" ry="16" />
+    </clipPath>
+    <g id="w-blossom">
+      <path d="M0,-11 C3.5,-10 5,-4.5 0,-1 C-5,-4.5 -3.5,-10 0,-11 Z" />
+      <path d="M0,-11 C3.5,-10 5,-4.5 0,-1 C-5,-4.5 -3.5,-10 0,-11 Z" transform="rotate(72)" />
+      <path d="M0,-11 C3.5,-10 5,-4.5 0,-1 C-5,-4.5 -3.5,-10 0,-11 Z" transform="rotate(144)" />
+      <path d="M0,-11 C3.5,-10 5,-4.5 0,-1 C-5,-4.5 -3.5,-10 0,-11 Z" transform="rotate(216)" />
+      <path d="M0,-11 C3.5,-10 5,-4.5 0,-1 C-5,-4.5 -3.5,-10 0,-11 Z" transform="rotate(288)" />
+      <circle cx="0" cy="0" r="2" fill="#C93B3B" />
+    </g>
+    <path id="w-petal" d="M0,-5 C2.5,-3 3,1.5 0,5 C-3,1.5 -2.5,-3 0,-5 Z" />
+  </defs>
+
+  <g clip-path="url(#w-clip)">
+    <rect width="920" height="282" fill="url(#w-bg)" />
+
+    <!-- Subtle Mt. Fuji & Sun Watermark (Bottom Right) -->
+    <circle cx="842" cy="196" r="26" fill="#DE5E5E" opacity="0.1" />
+    <path d="M685,282 C735,256 774,220 802,184 L816,180 L830,184 C858,220 897,256 947,282 Z" fill="#24324A" opacity="0.07" />
+
+    <!-- Sakura Branch (Top Right Framing) -->
+    <path d="M926,22 C874,36 832,56 782,66 C754,72 728,70 704,64" fill="none" stroke="#472F35" stroke-width="5.5" stroke-linecap="round" />
+    <path d="M846,46 C826,72 802,90 774,102" fill="none" stroke="#472F35" stroke-width="3" stroke-linecap="round" />
+    <use href="#w-blossom" transform="translate(894, 30) scale(1.2)" fill="#F398B4" />
+    <use href="#w-blossom" transform="translate(862, 50) scale(1.05)" fill="#FAD3DF" />
+    <use href="#w-blossom" transform="translate(836, 32) scale(0.95)" fill="#FFF2F6" />
+    <use href="#w-blossom" transform="translate(812, 68) scale(1.15)" fill="#E3678D" />
+    <use href="#w-blossom" transform="translate(778, 98) scale(0.9)" fill="#FAD3DF" />
+    <use href="#w-blossom" transform="translate(756, 66) scale(1.0)" fill="#F398B4" />
+    <use href="#w-blossom" transform="translate(716, 64) scale(0.85)" fill="#FAD3DF" />
+
+    <!-- Sakura Accent (Bottom Left) -->
+    <path d="M-6,264 C32,250 66,242 104,248" fill="none" stroke="#472F35" stroke-width="4" stroke-linecap="round" />
+    <use href="#w-blossom" transform="translate(26, 256) scale(1.0)" fill="#FAD3DF" />
+    <use href="#w-blossom" transform="translate(62, 246) scale(1.1)" fill="#F398B4" />
+    <use href="#w-blossom" transform="translate(98, 248) scale(0.85)" fill="#E3678D" />
+
+    <!-- Scattered Drifting Petals -->
+    <use href="#w-petal" transform="translate(690, 128) rotate(35)" fill="#F295B2" opacity="0.65" />
+    <use href="#w-petal" transform="translate(744, 162) rotate(-25)" fill="#F6B8CB" opacity="0.7" />
+    <use href="#w-petal" transform="translate(650, 224) rotate(55)" fill="#F295B2" opacity="0.55" />
+    <use href="#w-petal" transform="translate(866, 134) rotate(-40)" fill="#E3678D" opacity="0.55" />
+
+    <!-- Inner Washi Border -->
+    <rect x="8" y="8" width="904" height="266" rx="11" fill="none" stroke="#EAD2DC" stroke-width="1.2" />
+
+    <!-- Header Strip -->
+    <rect x="28" y="22" width="24" height="24" rx="5" fill="#C93B3B" />
+    <text x="40" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">七</text>
+    <text x="64" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9E2A2A" letter-spacing="0.5">初めまして  ·  HAJIMEMASHITE</text>
+    <text x="668" y="39" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A6475">zaknong7.ts</text>
+
+    <line x1="28" y1="56" x2="672" y2="56" stroke="#EAD4DC" stroke-width="1" />
+
+    <!-- Line Numbers -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#B08495" text-anchor="end">
+      <text x="46" y="84">01</text>
+      <text x="46" y="106">02</text>
+      <text x="46" y="128">03</text>
+      <text x="46" y="150">04</text>
+      <text x="46" y="172">05</text>
+      <text x="46" y="194">06</text>
+      <text x="46" y="216">07</text>
+      <text x="46" y="238">08</text>
+      <text x="46" y="260">09</text>
+    </g>
+
+    <!-- Syntax Highlighted TypeScript Profile -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+      <text x="64" y="84">
+        <tspan fill="#B32D2D" font-weight="700">const</tspan>
+        <tspan fill="#182234" font-weight="700"> zaknong7</tspan>
+        <tspan fill="#4A5568"> = {</tspan>
+      </text>
+      <text x="84" y="106">
+        <tspan fill="#3B4963" font-weight="600">name:</tspan>
+        <tspan fill="#8C2344">      "Ahmad Zakky Nurfauzan"</tspan>
+        <tspan fill="#4A5568">,</tspan>
+      </text>
+      <text x="84" y="128">
+        <tspan fill="#3B4963" font-weight="600">role:</tspan>
+        <tspan fill="#8C2344">      "Frontend &amp; full-stack engineer"</tspan>
+        <tspan fill="#4A5568">,</tspan>
+      </text>
+      <text x="84" y="150">
+        <tspan fill="#3B4963" font-weight="600">location:</tspan>
+        <tspan fill="#8C2344">  "Bandung Barat, Indonesia"</tspan>
+        <tspan fill="#4A5568">,</tspan>
+      </text>
+      <text x="84" y="172">
+        <tspan fill="#3B4963" font-weight="600">currently:</tspan>
+        <tspan fill="#8C2344"> "building in public"</tspan>
+        <tspan fill="#4A5568">,</tspan>
+      </text>
+      <text x="84" y="194">
+        <tspan fill="#3B4963" font-weight="600">stack:</tspan>
+        <tspan fill="#4A5568">     [</tspan>
+        <tspan fill="#8C2344">"Java"</tspan><tspan fill="#4A5568">, </tspan>
+        <tspan fill="#8C2344">"JavaScript"</tspan><tspan fill="#4A5568">, </tspan>
+        <tspan fill="#8C2344">"HTML"</tspan><tspan fill="#4A5568">,</tspan>
+      </text>
+      <text x="176" y="216">
+        <tspan fill="#8C2344">"Kotlin"</tspan><tspan fill="#4A5568">, </tspan>
+        <tspan fill="#8C2344">"Blade"</tspan><tspan fill="#4A5568">, </tspan>
+        <tspan fill="#8C2344">"Python"</tspan>
+        <tspan fill="#4A5568">],</tspan>
+      </text>
+      <text x="84" y="238">
+        <tspan fill="#3B4963" font-weight="600">mantra:</tspan>
+        <tspan fill="#8C2344">    "Make useful things, then make them delightful"</tspan>
+        <tspan fill="#4A5568">,</tspan>
+      </text>
+      <text x="64" y="260" fill="#4A5568">};</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="918.5" height="280.5" rx="15.5" ry="15.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+  </g>
+</svg>

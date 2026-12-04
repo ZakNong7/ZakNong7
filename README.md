@@ -15,21 +15,11 @@
   <img src="./assets/sakura-divider.svg" width="100%" alt="" />
 </div>
 
-## whoami
+## 初めまして · Hajimemashite
 
-```typescript
-const zaknong7 = {
-  name: "Ahmad Zakky Nurfauzan",
-  role: "Frontend & full-stack engineer",
-  location: "Bandung Barat, Indonesia",
-  currently: "building in public",
-  stack: [
-    "Java", "JavaScript", "HTML",
-    "Kotlin", "Blade", "Python",
-  ],
-  mantra: "Make useful things, then make them delightful",
-};
-```
+<div align="center">
+  <img src="./assets/sakura-whoami.svg" width="100%" alt="Hajimemashite: Ahmad Zakky Nurfauzan, Frontend and full-stack engineer in Bandung Barat, Indonesia, building in public with Java, JavaScript, HTML, Kotlin, Blade, and Python" />
+</div>
 
 > Always learning, building in public, and open to meaningful collaborations.
 

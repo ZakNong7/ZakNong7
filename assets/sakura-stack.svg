@@ -1,43 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="920" height="148" role="img" aria-labelledby="stack-title stack-desc">
-  <title id="stack-title">Tech Arsenal - Core Stack &amp; Focus Areas</title>
-  <desc id="stack-desc">Three engineering domains: Web and Frontend (HTML, JavaScript, Blade, PHP), Core and Mobile (Java, Kotlin, C++), and AI/ML and Automation (Python).</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 226" width="920" height="226" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Tech Arsenal - Sakura Edition</title>
+  <desc id="stack-desc">Eight core languages (Java, JavaScript, HTML, Kotlin, Blade, Python, PHP, C++) organized across Web and Frontend, Core and Mobile, and AI/ML and Automation, framed with sakura blossoms.</desc>
+
   <defs>
     <linearGradient id="stack-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFF9FB" />
-      <stop offset="100%" stop-color="#F7ECF1" />
+      <stop offset="0%" stop-color="#FFF8FA" />
+      <stop offset="55%" stop-color="#FCECF2" />
+      <stop offset="100%" stop-color="#F7E2EB" />
     </linearGradient>
-    <clipPath id="stack-clip"><rect width="920" height="148" rx="16" /></clipPath>
+    <clipPath id="stack-clip"><rect width="920" height="226" rx="16" /></clipPath>
+    <g id="st-blossom">
+      <path d="M0,-10 C3.2,-9 4.5,-4 0,-1 C-4.5,-4 -3.2,-9 0,-10 Z" />
+      <path d="M0,-10 C3.2,-9 4.5,-4 0,-1 C-4.5,-4 -3.2,-9 0,-10 Z" transform="rotate(72)" />
+      <path d="M0,-10 C3.2,-9 4.5,-4 0,-1 C-4.5,-4 -3.2,-9 0,-10 Z" transform="rotate(144)" />
+      <path d="M0,-10 C3.2,-9 4.5,-4 0,-1 C-4.5,-4 -3.2,-9 0,-10 Z" transform="rotate(216)" />
+      <path d="M0,-10 C3.2,-9 4.5,-4 0,-1 C-4.5,-4 -3.2,-9 0,-10 Z" transform="rotate(288)" />
+      <circle cx="0" cy="0" r="1.8" fill="#C93B3B" />
+    </g>
+    <path id="st-petal" d="M0,-5 C2.5,-3 3,1.5 0,5 C-3,1.5 -2.5,-3 0,-5 Z" />
   </defs>
 
   <g clip-path="url(#stack-clip)">
-    <rect width="920" height="148" fill="url(#stack-bg)" />
-    <rect x="8" y="8" width="904" height="132" rx="11" fill="none" stroke="#EAD2DC" stroke-width="1.2" />
+    <rect width="920" height="226" fill="url(#stack-bg)" />
+
+    <!-- Distant Soft Hill Silhouette along Bottom -->
+    <path d="M0,204 Q240,182 480,200 Q720,216 920,188 L920,226 L0,226 Z" fill="#C494A8" opacity="0.14" />
+
+    <!-- Sakura Branch (Top Left) -->
+    <path d="M-6,18 C36,28 74,40 112,42" fill="none" stroke="#472F35" stroke-width="4.5" stroke-linecap="round" />
+    <use href="#st-blossom" transform="translate(22, 24) scale(1.1)" fill="#FAD3DF" />
+    <use href="#st-blossom" transform="translate(56, 36) scale(1.0)" fill="#F398B4" />
+    <use href="#st-blossom" transform="translate(92, 42) scale(0.85)" fill="#E3678D" />
+
+    <!-- Sakura Branch (Top Right) -->
+    <path d="M926,18 C880,28 836,42 792,46" fill="none" stroke="#472F35" stroke-width="4.5" stroke-linecap="round" />
+    <use href="#st-blossom" transform="translate(894, 24) scale(1.15)" fill="#F398B4" />
+    <use href="#st-blossom" transform="translate(860, 38) scale(1.0)" fill="#FAD3DF" />
+    <use href="#st-blossom" transform="translate(822, 44) scale(0.9)" fill="#FFF2F6" />
+    <use href="#st-blossom" transform="translate(794, 46) scale(0.8)" fill="#E3678D" />
+
+    <!-- Scattered Petals -->
+    <use href="#st-petal" transform="translate(302, 28) rotate(35)" fill="#F295B2" opacity="0.7" />
+    <use href="#st-petal" transform="translate(612, 24) rotate(-30)" fill="#F6B8CB" opacity="0.75" />
+    <use href="#st-petal" transform="translate(460, 208) rotate(60)" fill="#E3678D" opacity="0.45" />
+
+    <!-- Inner Frame -->
+    <rect x="8" y="8" width="904" height="210" rx="11" fill="none" stroke="#EAD2DC" stroke-width="1.2" />
+
+    <!-- Sakura-Tinted Language Pills Row (Centered) -->
+    <g transform="translate(116, 22)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">
+      <!-- Java -->
+      <rect x="0" y="0" width="76" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="15" cy="15" r="4" fill="#B07219" />
+      <text x="25" y="19">Java</text>
+
+      <!-- JavaScript -->
+      <rect x="86" y="0" width="102" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="101" cy="15" r="4" fill="#D4B22A" />
+      <text x="111" y="19">JavaScript</text>
+
+      <!-- HTML -->
+      <rect x="198" y="0" width="76" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="213" cy="15" r="4" fill="#E34C26" />
+      <text x="223" y="19">HTML</text>
+
+      <!-- Kotlin -->
+      <rect x="284" y="0" width="78" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="299" cy="15" r="4" fill="#8E5EF7" />
+      <text x="309" y="19">Kotlin</text>
+
+      <!-- Blade -->
+      <rect x="372" y="0" width="76" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="387" cy="15" r="4" fill="#F7523F" />
+      <text x="397" y="19">Blade</text>
+
+      <!-- Python -->
+      <rect x="458" y="0" width="84" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="473" cy="15" r="4" fill="#3572A5" />
+      <text x="483" y="19">Python</text>
+
+      <!-- PHP -->
+      <rect x="552" y="0" width="66" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="567" cy="15" r="4" fill="#4F5D95" />
+      <text x="577" y="19">PHP</text>
+
+      <!-- C++ -->
+      <rect x="628" y="0" width="66" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5C5D0" stroke-width="1" />
+      <circle cx="643" cy="15" r="4" fill="#D93B6B" />
+      <text x="653" y="19">C++</text>
+    </g>
+
+    <line x1="28" y1="68" x2="892" y2="68" stroke="#EAD4DC" stroke-width="1" />
 
     <!-- Pillar 1: Web & Frontend -->
-    <rect x="26" y="26" width="10" height="10" rx="2" fill="#C93B3B" />
-    <text x="44" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#9E2A2A" letter-spacing="0.6">WEB &amp; FRONTEND</text>
-    <text x="26" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">HTML · JS · Blade</text>
-    <text x="26" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A5568">Responsive UI, Laravel &amp; PHP apps</text>
-    <text x="26" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">Decko · kost-zone · panetra</text>
+    <use href="#st-blossom" transform="translate(36, 98) scale(0.78)" fill="#E3678D" />
+    <text x="52" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#9E2A2A" letter-spacing="0.6">WEB &amp; FRONTEND</text>
+    <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">HTML · JS · Blade</text>
+    <text x="28" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A5568">Responsive UI, Laravel &amp; PHP apps</text>
+    <text x="28" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">Decko · kost-zone · panetra</text>
 
-    <line x1="316" y1="26" x2="316" y2="122" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="316" y1="86" x2="316" y2="196" stroke="#EAD4DC" stroke-width="1" />
 
     <!-- Pillar 2: Core & Mobile -->
-    <rect x="342" y="26" width="10" height="10" rx="2" fill="#24324A" />
-    <text x="360" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#24324A" letter-spacing="0.6">CORE &amp; MOBILE</text>
-    <text x="342" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">Java · Kotlin · C++</text>
-    <text x="342" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A5568">Desktop, Android &amp; 2D game loops</text>
-    <text x="342" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">Bullet_Hell · Airus · Bubble-binary</text>
+    <use href="#st-blossom" transform="translate(350, 98) scale(0.78)" fill="#F398B4" />
+    <text x="366" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#24324A" letter-spacing="0.6">CORE &amp; MOBILE</text>
+    <text x="342" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">Java · Kotlin · C++</text>
+    <text x="342" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A5568">Desktop, Android &amp; 2D game loops</text>
+    <text x="342" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">Bullet_Hell · Airus · Bubble-binary</text>
 
-    <line x1="632" y1="26" x2="632" y2="122" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="632" y1="86" x2="632" y2="196" stroke="#EAD4DC" stroke-width="1" />
 
     <!-- Pillar 3: AI / ML & Automation -->
-    <rect x="658" y="26" width="10" height="10" rx="2" fill="#B83B5E" />
-    <text x="676" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#8C2845" letter-spacing="0.6">AI / ML &amp; AUTOMATION</text>
-    <text x="658" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">Python · Data</text>
-    <text x="658" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A5568">MILP optimization &amp; ML evaluation</text>
-    <text x="658" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">panetra · cyber-log-evaluation</text>
+    <use href="#st-blossom" transform="translate(666, 98) scale(0.78)" fill="#E3678D" />
+    <text x="682" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#8C2845" letter-spacing="0.6">AI / ML &amp; AUTOMATION</text>
+    <text x="658" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">Python · Data</text>
+    <text x="658" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4A5568">MILP optimization &amp; ML evaluation</text>
+    <text x="658" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#24324A">panetra · cyber-log-evaluation</text>
 
-    <rect x="0.75" y="0.75" width="918.5" height="146.5" rx="15.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+    <rect x="0.75" y="0.75" width="918.5" height="224.5" rx="15.5" ry="15.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
   </g>
 </svg>
