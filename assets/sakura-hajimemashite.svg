@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 198" width="920" height="198" role="img" aria-labelledby="haji-title haji-desc">
+  <title id="haji-title">Hajimemashite - Ahmad Zakky Nurfauzan Introduction</title>
+  <desc id="haji-desc">Japanese greeting card introducing Ahmad Zakky Nurfauzan, frontend and full-stack engineer based in Bandung Barat, Indonesia, building in public.</desc>
+
+  <defs>
+    <linearGradient id="haji-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9FB" />
+      <stop offset="55%" stop-color="#FCEEF3" />
+      <stop offset="100%" stop-color="#F4EBF3" />
+    </linearGradient>
+    <clipPath id="haji-clip">
+      <rect x="0" y="0" width="920" height="198" rx="16" ry="16" />
+    </clipPath>
+    <g id="hb">
+      <path d="M0,-11 C3.8,-10 5.5,-4.5 0,-1 C-5.5,-4.5 -3.8,-10 0,-11 Z" />
+      <path d="M0,-11 C3.8,-10 5.5,-4.5 0,-1 C-5.5,-4.5 -3.8,-10 0,-11 Z" transform="rotate(72)" />
+      <path d="M0,-11 C3.8,-10 5.5,-4.5 0,-1 C-5.5,-4.5 -3.8,-10 0,-11 Z" transform="rotate(144)" />
+      <path d="M0,-11 C3.8,-10 5.5,-4.5 0,-1 C-5.5,-4.5 -3.8,-10 0,-11 Z" transform="rotate(216)" />
+      <path d="M0,-11 C3.8,-10 5.5,-4.5 0,-1 C-5.5,-4.5 -3.8,-10 0,-11 Z" transform="rotate(288)" />
+      <circle cx="0" cy="0" r="2.1" fill="#C93B3B" />
+    </g>
+    <path id="hp" d="M0,-5 C2.5,-3 3,2 0,5 C-3,2 -2.5,-3 0,-5 Z" />
+  </defs>
+
+  <g clip-path="url(#haji-clip)">
+    <rect x="0" y="0" width="920" height="198" fill="url(#haji-bg)" />
+
+    <!-- Subtle Mt. Fuji & Sun Watermark on Right -->
+    <circle cx="826" cy="96" r="26" fill="#DE5E5E" opacity="0.07" />
+    <path d="M680,198 C734,170 774,126 802,90 L816,85 L830,90 C858,126 898,170 952,198 Z" fill="#24324A" opacity="0.055" />
+
+    <!-- Overhanging Sakura Branch (Top Right, Safe From Text) -->
+    <path d="M926,20 C872,30 826,48 776,56 C746,60 722,58 702,52" fill="none" stroke="#472F35" stroke-width="5.5" stroke-linecap="round" opacity="0.82" />
+    <path d="M852,38 C832,56 812,68 788,78" fill="none" stroke="#472F35" stroke-width="3" stroke-linecap="round" opacity="0.75" />
+    <use href="#hb" transform="translate(894, 26) scale(1.2)" fill="#F398B4" />
+    <use href="#hb" transform="translate(866, 38) scale(1.0)" fill="#FAD3DF" />
+    <use href="#hb" transform="translate(838, 22) scale(0.85)" fill="#FFF2F6" />
+    <use href="#hb" transform="translate(818, 60) scale(1.1)" fill="#E3678D" />
+    <use href="#hb" transform="translate(784, 50) scale(0.95)" fill="#FAD3DF" />
+    <use href="#hb" transform="translate(746, 56) scale(0.9)" fill="#F398B4" />
+    <use href="#hb" transform="translate(708, 52) scale(0.75)" fill="#FFF2F6" />
+
+    <!-- Floating Petals on Right -->
+    <use href="#hp" transform="translate(736, 98) rotate(32)" fill="#F398B4" opacity="0.8" />
+    <use href="#hp" transform="translate(686, 82) rotate(-24)" fill="#FAD3DF" opacity="0.9" />
+    <use href="#hp" transform="translate(768, 122) rotate(48)" fill="#E3678D" opacity="0.65" />
+
+    <!-- Inner Japanese Washi Frame -->
+    <rect x="8" y="8" width="904" height="182" rx="11" fill="none" stroke="#EAD2DC" stroke-width="1.2" />
+
+    <!-- Header Row -->
+    <rect x="28" y="22" width="24" height="24" rx="5" fill="#C93B3B" />
+    <text x="40" y="38.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">初</text>
+    <text x="64" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#9E2A2A">はじめまして  ·  Hajimemashite</text>
+
+    <line x1="28" y1="56" x2="686" y2="56" stroke="#EAD4DC" stroke-width="1" />
+
+    <!-- Greeting & Bio (Non-code, Clean Human Prose) -->
+    <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#182234">Hi, I'm Ahmad Zakky Nurfauzan.</text>
+    <text x="28" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#3B4963">Frontend &amp; full-stack engineer based in Bandung Barat, Indonesia, building in public</text>
+    <text x="28" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#3B4963">and always learning across Java, JavaScript, HTML, Kotlin, Blade, and Python.</text>
+
+    <!-- Bottom Mantra & Collaboration Bar -->
+    <line x1="28" y1="154" x2="892" y2="154" stroke="#EAD4DC" stroke-width="1" />
+    <use href="#hb" transform="translate(38, 174) scale(0.7)" fill="#E3678D" />
+    <text x="54" y="178.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#24324A">Make useful things, then make them delightful.</text>
+    <text x="892" y="178.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#8C2845">Open to meaningful collaborations</text>
+
+    <rect x="0.75" y="0.75" width="918.5" height="196.5" rx="15.5" ry="15.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+  </g>
+</svg>

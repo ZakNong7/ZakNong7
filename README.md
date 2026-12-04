@@ -17,9 +17,9 @@
 
 ## はじめまして · Hajimemashite
 
-I'm **Ahmad Zakky Nurfauzan**, a frontend and full-stack engineer based in **Bandung Barat, Indonesia**, currently building in public and always learning. I work across Java, JavaScript, HTML, Kotlin, Blade, and Python, guided by a simple goal: *make useful things, then make them delightful.*
-
-> Collaborations are welcome when they are meaningful.
+<div align="center">
+  <img src="./assets/sakura-hajimemashite.svg" width="100%" alt="Hajimemashite: Hi, I'm Ahmad Zakky Nurfauzan, frontend and full-stack engineer based in Bandung Barat, Indonesia, building in public across Java, JavaScript, HTML, Kotlin, Blade, and Python." />
+</div>
 
 <div align="center">
   <img src="./assets/sakura-divider.svg" width="100%" alt="" />
