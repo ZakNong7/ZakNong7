@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 186" width="440" height="186" role="img" aria-labelledby="t-decko d-decko">
+  <title id="t-decko">Decko - Kanban Task Workspace</title>
+  <desc id="d-decko">Real-time Kanban task workspace with 4-tier role access control, built in JavaScript.</desc>
+  <defs>
+    <linearGradient id="bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9FB" />
+      <stop offset="100%" stop-color="#F4EFF6" />
+    </linearGradient>
+    <clipPath id="clip-d"><rect width="440" height="186" rx="14" /></clipPath>
+  </defs>
+  <g clip-path="url(#clip-d)">
+    <rect width="440" height="186" fill="url(#bg-d)" />
+    <!-- Subtle Pagoda / Rooftop Corner Accent -->
+    <path d="M362,48 L416,48 L389,26 Z" fill="#24324A" opacity="0.08" />
+    <circle cx="408" cy="30" r="5" fill="#F295B2" opacity="0.5" />
+
+    <!-- Category Pill -->
+    <rect x="24" y="22" width="124" height="24" rx="6" fill="#24324A" />
+    <text x="86" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" letter-spacing="0.6">KANBAN + RBAC</text>
+
+    <!-- Repo Name -->
+    <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#182234">Decko</text>
+
+    <!-- Real Description -->
+    <text x="24" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3B4963">Real-time Kanban workspace with</text>
+    <text x="24" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3B4963">4-tier Role-Based Access Control.</text>
+
+    <line x1="24" y1="144" x2="416" y2="144" stroke="#E4DAE8" stroke-width="1" />
+    <circle cx="30" cy="164" r="5" fill="#D4B22A" />
+    <text x="42" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#24324A">JavaScript · Docker</text>
+    <text x="416" y="168" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#9E2A2A">Open repo</text>
+
+    <rect x="0.75" y="0.75" width="438.5" height="184.5" rx="13.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+  </g>
+</svg>

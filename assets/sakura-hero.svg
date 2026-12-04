@@ -1,237 +1,278 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Ahmad Zakky Nurfauzan - Daytime Sakura Japanese Landscape Banner</title>
-  <desc id="hero-desc">A morning Japanese landscape featuring Mount Fuji, a vermilion Torii gate by a calm lake, a pagoda silhouette, and blooming sakura branches.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Ahmad Zakky Nurfauzan - Daytime Sakura and Mount Fuji Landscape</title>
+  <desc id="hero-desc">Illustrated Japanese morning landscape with Mount Fuji, a five-story pagoda, a vermilion Torii gate and arched wooden bridge over a reflective lake, framed by blooming sakura trees.</desc>
 
   <defs>
-    <clipPath id="banner-clip">
-      <rect x="0" y="0" width="1200" height="360" rx="18" ry="18" />
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1200" height="410" rx="20" ry="20" />
     </clipPath>
 
-    <linearGradient id="sky-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#D4EBF8" />
-      <stop offset="52%" stop-color="#F6E9EE" />
-      <stop offset="100%" stop-color="#FFF7F9" />
+    <linearGradient id="morning-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBE4F6" />
+      <stop offset="48%" stop-color="#F2E2EA" />
+      <stop offset="100%" stop-color="#FFF2F5" />
     </linearGradient>
 
-    <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F29494" stop-opacity="0.45" />
-      <stop offset="65%" stop-color="#F9D5DC" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#FFF7F9" stop-opacity="0" />
+    <radialGradient id="sun-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F27E7E" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#F7C2CC" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFF2F5" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="fuji-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2D425E" />
-      <stop offset="65%" stop-color="#486180" />
+    <linearGradient id="fuji-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22354D" />
+      <stop offset="58%" stop-color="#3F5875" />
       <stop offset="100%" stop-color="#768BA6" />
     </linearGradient>
 
-    <linearGradient id="lake-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#C8E1F0" />
-      <stop offset="100%" stop-color="#DFEEF7" />
+    <linearGradient id="lake-water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BCD9EC" />
+      <stop offset="55%" stop-color="#D7E9F5" />
+      <stop offset="100%" stop-color="#F3E5EC" />
     </linearGradient>
 
-    <linearGradient id="mist-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15" />
+    <linearGradient id="mist-veil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.65" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Reusable 5-petal sakura blossom -->
-    <g id="sakura-flower">
+    <!-- 5-petal sakura blossom -->
+    <g id="blossom">
       <path d="M0,-12 C4,-11 6,-5 0,-1 C-6,-5 -4,-11 0,-12 Z" />
       <path d="M0,-12 C4,-11 6,-5 0,-1 C-6,-5 -4,-11 0,-12 Z" transform="rotate(72)" />
       <path d="M0,-12 C4,-11 6,-5 0,-1 C-6,-5 -4,-11 0,-12 Z" transform="rotate(144)" />
       <path d="M0,-12 C4,-11 6,-5 0,-1 C-6,-5 -4,-11 0,-12 Z" transform="rotate(216)" />
       <path d="M0,-12 C4,-11 6,-5 0,-1 C-6,-5 -4,-11 0,-12 Z" transform="rotate(288)" />
-      <circle cx="0" cy="0" r="2.2" fill="#C93B3B" />
+      <circle cx="0" cy="0" r="2.1" fill="#C93B3B" />
     </g>
 
-    <!-- Single falling petal -->
-    <path id="petal" d="M0,-6 C3,-4 4,2 0,6 C-4,2 -3,-4 0,-6 Z" />
+    <!-- Drifting petal -->
+    <path id="falling-petal" d="M0,-6 C3,-4 4,2 0,6 C-4,2 -3,-4 0,-6 Z" />
 
     <style>
-      .petal-drift-1 {
-        animation: drift1 9s ease-in-out infinite;
-      }
-      .petal-drift-2 {
-        animation: drift2 11s ease-in-out infinite;
-      }
-      .petal-drift-3 {
-        animation: drift3 10s ease-in-out infinite;
-      }
-      @keyframes drift1 {
+      .drift-a { animation: dA 10s ease-in-out infinite; }
+      .drift-b { animation: dB 12s ease-in-out infinite; }
+      .drift-c { animation: dC 11s ease-in-out infinite; }
+      @keyframes dA {
         0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
-        15% { opacity: 0.9; }
-        85% { opacity: 0.85; }
-        100% { transform: translate(-75px, 110px) rotate(140deg); opacity: 0; }
+        15% { opacity: 0.92; }
+        85% { opacity: 0.88; }
+        100% { transform: translate(-85px, 130px) rotate(140deg); opacity: 0; }
       }
-      @keyframes drift2 {
-        0% { transform: translate(0px, 0px) rotate(15deg); opacity: 0; }
-        20% { opacity: 0.85; }
-        80% { opacity: 0.8; }
-        100% { transform: translate(-55px, 130px) rotate(-110deg); opacity: 0; }
+      @keyframes dB {
+        0% { transform: translate(0px, 0px) rotate(20deg); opacity: 0; }
+        20% { opacity: 0.86; }
+        80% { opacity: 0.82; }
+        100% { transform: translate(-65px, 145px) rotate(-120deg); opacity: 0; }
       }
-      @keyframes drift3 {
-        0% { transform: translate(0px, 0px) rotate(-10deg); opacity: 0; }
-        15% { opacity: 0.8; }
-        85% { opacity: 0.75; }
-        100% { transform: translate(-90px, 95px) rotate(165deg); opacity: 0; }
+      @keyframes dC {
+        0% { transform: translate(0px, 0px) rotate(-12deg); opacity: 0; }
+        15% { opacity: 0.82; }
+        85% { opacity: 0.78; }
+        100% { transform: translate(-100px, 110px) rotate(160deg); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .petal-drift-1, .petal-drift-2, .petal-drift-3 {
-          animation: none;
-          opacity: 0.8;
-        }
+        .drift-a, .drift-b, .drift-c { animation: none; opacity: 0.82; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#banner-clip)">
-    <!-- Morning Sky -->
-    <rect x="0" y="0" width="1200" height="360" fill="url(#sky-grad)" />
+  <g clip-path="url(#hero-clip)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="1200" height="410" fill="url(#morning-sky)" />
 
-    <!-- Morning Sun & Halo -->
-    <circle cx="910" cy="112" r="108" fill="url(#sun-glow)" />
-    <circle cx="910" cy="112" r="44" fill="#E66C6C" opacity="0.82" />
+    <!-- Subtle Japanese Seigaiha Horizon Texture (Top Right Sky, Very Light) -->
+    <g fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.32">
+      <circle cx="910" cy="118" r="168" />
+      <circle cx="910" cy="118" r="230" />
+    </g>
 
-    <!-- Distant Mountain Layers -->
-    <path d="M0,255 Q160,208 330,238 Q480,262 640,218 Q790,192 980,235 Q1100,252 1200,224 L1200,275 L0,275 Z" fill="#A6B7CC" opacity="0.55" />
-    <path d="M0,268 Q185,228 360,252 Q510,270 675,235 L1200,250 L1200,275 L0,275 Z" fill="#7D93AE" opacity="0.6" />
+    <!-- Morning Sun -->
+    <circle cx="910" cy="118" r="135" fill="url(#sun-aura)" />
+    <circle cx="910" cy="118" r="46" fill="#DE5E5E" opacity="0.88" />
+
+    <!-- Layered Distant Ridges -->
+    <path d="M0,278 Q155,222 330,254 Q500,282 670,232 Q840,196 1020,248 Q1120,265 1200,235 L1200,305 L0,305 Z" fill="#A9BBD0" opacity="0.55" />
+    <path d="M0,292 Q195,246 390,276 Q550,295 720,256 L1200,272 L1200,305 L0,305 Z" fill="#7B91AC" opacity="0.62" />
 
     <!-- Mount Fuji -->
-    <path d="M575,274 C655,244 732,175 786,104 L810,98 L834,104 C888,175 965,244 1045,274 Z" fill="url(#fuji-grad)" />
-    <!-- Fuji Snow Cap -->
-    <path d="M786,104 L810,98 L834,104 C850,126 868,146 888,164 L866,154 L848,170 L829,153 L810,168 L791,152 L773,167 L756,152 L734,162 C754,144 770,125 786,104 Z" fill="#FFFFFF" />
-    <path d="M810,98 L834,104 C850,126 868,146 888,164 L866,154 L848,170 L829,153 L810,168 Z" fill="#E5EFF8" opacity="0.7" />
+    <path d="M565,304 C658,270 738,195 796,114 L822,107 L848,114 C906,195 986,270 1079,304 Z" fill="url(#fuji-body)" />
+    <!-- Snow Cap with Morning Blush Shadow -->
+    <path d="M796,114 L822,107 L848,114 C866,139 886,162 910,183 L885,171 L865,190 L843,170 L822,188 L801,169 L781,187 L762,169 L736,181 C759,161 778,139 796,114 Z" fill="#FFFFFF" />
+    <path d="M822,107 L848,114 C866,139 886,162 910,183 L885,171 L865,190 L843,170 L822,188 Z" fill="#FADCE4" opacity="0.68" />
 
-    <!-- Morning Mist Band -->
-    <ellipse cx="780" cy="252" rx="340" ry="20" fill="url(#mist-grad)" />
-    <ellipse cx="470" cy="242" rx="220" ry="14" fill="url(#mist-grad)" />
+    <!-- Drifting Morning Mist -->
+    <ellipse cx="810" cy="274" rx="355" ry="22" fill="url(#mist-veil)" />
+    <ellipse cx="520" cy="264" rx="235" ry="15" fill="url(#mist-veil)" />
 
-    <!-- Five-Story Pagoda Silhouette on Left Ridge -->
-    <g transform="translate(548, 174)" fill="#344760">
-      <rect x="19" y="-8" width="2" height="14" />
-      <path d="M4,12 Q20,6 36,12 L32,16 L8,16 Z" />
+    <!-- Five-Story Pagoda & Cedar Grove on Mid-Ridge -->
+    <g fill="#2F425B">
+      <path d="M518,304 L530,272 L542,304 Z" opacity="0.7" />
+      <path d="M535,304 L548,266 L561,304 Z" opacity="0.85" />
+      <path d="M598,304 L610,270 L622,304 Z" opacity="0.75" />
+    </g>
+    <g transform="translate(556, 188)" fill="#2B3D55">
+      <rect x="19" y="-10" width="2.2" height="16" />
+      <path d="M4,12 Q20,5 36,12 L32,16 L8,16 Z" />
       <rect x="11" y="16" width="18" height="9" />
-      <path d="M2,27 Q20,21 38,27 L33,31 L7,31 Z" />
+      <path d="M2,27 Q20,20 38,27 L33,31 L7,31 Z" />
       <rect x="10" y="31" width="20" height="10" />
-      <path d="M0,43 Q20,37 40,43 L34,47 L6,47 Z" />
+      <path d="M0,43 Q20,36 40,43 L34,47 L6,47 Z" />
       <rect x="9" y="47" width="22" height="10" />
-      <path d="M-2,59 Q20,53 42,59 L35,63 L5,63 Z" />
+      <path d="M-2,59 Q20,52 42,59 L35,63 L5,63 Z" />
       <rect x="8" y="63" width="24" height="12" />
-      <path d="M-4,77 Q20,70 44,77 L37,82 L3,82 Z" />
-      <rect x="7" y="82" width="26" height="14" />
+      <path d="M-4,77 Q20,69 44,77 L37,82 L3,82 Z" />
+      <rect x="6" y="82" width="28" height="34" />
     </g>
 
     <!-- Calm Morning Lake -->
-    <rect x="0" y="274" width="1200" height="86" fill="url(#lake-grad)" />
+    <rect x="0" y="304" width="1200" height="106" fill="url(#lake-water)" />
 
-    <!-- Subtle Fuji Lake Reflection -->
-    <path d="M640,274 L980,274 L845,332 L775,332 Z" fill="#6F8AA8" opacity="0.18" />
+    <!-- Fuji Reflection -->
+    <path d="M645,304 L999,304 L852,374 L792,374 Z" fill="#5D7899" opacity="0.16" />
+
+    <!-- Sun Reflection Shimmer -->
+    <g fill="#F4A2AE" opacity="0.34">
+      <rect x="886" y="312" width="48" height="3" rx="1.5" />
+      <rect x="874" y="324" width="72" height="2.5" rx="1.2" />
+      <rect x="892" y="337" width="36" height="2.5" rx="1.2" />
+      <rect x="880" y="350" width="58" height="2" rx="1" />
+    </g>
+
+    <!-- Curved Arched Taiko Bridge (Mid-Right Shore) -->
+    <g transform="translate(650, 276)">
+      <path d="M0,34 Q68,-6 136,34" fill="none" stroke="#8C3B3B" stroke-width="6" stroke-linecap="round" />
+      <path d="M6,24 Q68,-14 130,24" fill="none" stroke="#C93B3B" stroke-width="3" stroke-linecap="round" />
+      <line x1="22" y1="26" x2="22" y2="17" stroke="#C93B3B" stroke-width="2.5" />
+      <line x1="45" y1="14" x2="45" y2="5" stroke="#C93B3B" stroke-width="2.5" />
+      <line x1="68" y1="10" x2="68" y2="1" stroke="#C93B3B" stroke-width="2.5" />
+      <line x1="91" y1="14" x2="91" y2="5" stroke="#C93B3B" stroke-width="2.5" />
+      <line x1="114" y1="26" x2="114" y2="17" stroke="#C93B3B" stroke-width="2.5" />
+      <line x1="34" y1="30" x2="34" y2="42" stroke="#4F383C" stroke-width="3" />
+      <line x1="102" y1="30" x2="102" y2="42" stroke="#4F383C" stroke-width="3" />
+    </g>
 
     <!-- Shoreline Banks -->
-    <path d="M0,264 Q180,256 360,274 L0,274 Z" fill="#5A6E5C" opacity="0.55" />
-    <path d="M900,274 Q1040,255 1200,264 L1200,274 Z" fill="#495E54" opacity="0.72" />
+    <path d="M0,294 Q190,282 390,304 L0,304 Z" fill="#4E6557" opacity="0.62" />
+    <path d="M905,304 Q1045,280 1200,294 L1200,304 Z" fill="#3E544B" opacity="0.78" />
 
     <!-- Water Ripples -->
-    <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.55">
-      <line x1="210" y1="292" x2="310" y2="292" stroke-width="2" />
-      <line x1="690" y1="296" x2="770" y2="296" stroke-width="1.6" />
-      <line x1="810" y1="312" x2="900" y2="312" stroke-width="1.8" />
-      <line x1="410" y1="326" x2="530" y2="326" stroke-width="1.5" />
-      <line x1="955" y1="334" x2="1045" y2="334" stroke-width="1.8" />
+    <g stroke="#FFFFFF" stroke-linecap="round" opacity="0.6">
+      <line x1="180" y1="326" x2="295" y2="326" stroke-width="2" />
+      <line x1="620" y1="334" x2="710" y2="334" stroke-width="1.6" />
+      <line x1="420" y1="358" x2="545" y2="358" stroke-width="1.8" />
+      <line x1="740" y1="376" x2="845" y2="376" stroke-width="1.5" />
+      <line x1="940" y1="374" x2="1065" y2="374" stroke-width="1.8" />
     </g>
 
     <!-- Vermilion Torii Gate by the Water -->
-    <g transform="translate(972, 206)">
-      <!-- Reflection in water -->
-      <g opacity="0.24" transform="translate(0, 146) scale(1, -0.75)">
-        <rect x="16" y="16" width="7" height="68" fill="#C93B3B" />
-        <rect x="65" y="16" width="7" height="68" fill="#C93B3B" />
-        <rect x="8" y="26" width="72" height="5" fill="#C93B3B" />
+    <g transform="translate(972, 224)">
+      <!-- Water Reflection -->
+      <g opacity="0.22" transform="translate(0, 176) scale(1, -0.78)">
+        <rect x="18" y="18" width="8" height="78" fill="#C93B3B" />
+        <rect x="74" y="18" width="8" height="78" fill="#C93B3B" />
+        <rect x="8" y="30" width="84" height="5.5" fill="#C93B3B" />
       </g>
-      <!-- Pillars -->
-      <rect x="16" y="16" width="7.5" height="68" fill="#C93B3B" />
-      <rect x="64.5" y="16" width="7.5" height="68" fill="#C93B3B" />
-      <!-- Pillar bases -->
-      <rect x="14.5" y="76" width="10.5" height="8" fill="#2A303D" />
-      <rect x="63" y="76" width="10.5" height="8" fill="#2A303D" />
-      <!-- Lower tie beam (nuki) -->
-      <rect x="7" y="29" width="74" height="5.5" rx="1" fill="#C93B3B" />
-      <!-- Center strut (gakuzuka) -->
-      <rect x="41.5" y="15" width="5" height="15" fill="#9E2A2A" />
-      <!-- Upper lintel (kasagi & shimaki) -->
-      <path d="M0,10 Q44,17 88,10 L86,16 Q44,22 2,16 Z" fill="#C93B3B" />
-      <path d="M-2,7 Q44,14 90,7 L88,11 Q44,18 0,11 Z" fill="#2A303D" />
+      <rect x="18" y="18" width="8" height="78" fill="#C93B3B" />
+      <rect x="74" y="18" width="8" height="78" fill="#C93B3B" />
+      <rect x="16" y="88" width="12" height="9" fill="#232936" />
+      <rect x="72" y="88" width="12" height="9" fill="#232936" />
+      <rect x="7" y="32" width="86" height="6" rx="1" fill="#C93B3B" />
+      <rect x="47" y="17" width="6" height="16" fill="#9A2626" />
+      <path d="M0,11 Q50,19 100,11 L97,17 Q50,24 3,17 Z" fill="#C93B3B" />
+      <path d="M-2,8 Q50,16 102,8 L100,12 Q50,20 0,12 Z" fill="#232936" />
     </g>
 
-    <!-- Sakura Branch (Top Right Framing) -->
+    <!-- Lush Sakura Canopy (Top & Right Framing) -->
     <g>
-      <path d="M1205,28 C1135,44 1075,78 1005,94 C960,104 915,102 885,96" fill="none" stroke="#4B3439" stroke-width="8" stroke-linecap="round" />
-      <path d="M1110,62 C1085,90 1055,112 1020,126" fill="none" stroke="#4B3439" stroke-width="4.5" stroke-linecap="round" />
-      <path d="M1045,84 C1018,62 995,46 962,36" fill="none" stroke="#4B3439" stroke-width="3.5" stroke-linecap="round" />
-      <path d="M1160,44 C1140,78 1122,102 1094,126" fill="none" stroke="#4B3439" stroke-width="4" stroke-linecap="round" />
+      <path d="M1208,34 C1130,52 1068,86 992,102 C944,112 895,108 860,100" fill="none" stroke="#472F35" stroke-width="10" stroke-linecap="round" />
+      <path d="M1125,64 C1095,98 1060,124 1018,142" fill="none" stroke="#472F35" stroke-width="5.5" stroke-linecap="round" />
+      <path d="M1050,90 C1022,64 996,46 958,34" fill="none" stroke="#472F35" stroke-width="4" stroke-linecap="round" />
+      <path d="M1168,48 C1150,86 1130,118 1098,148" fill="none" stroke="#472F35" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M950,105 C925,126 902,138 875,146" fill="none" stroke="#472F35" stroke-width="3" stroke-linecap="round" />
 
-      <!-- Blossom Clusters Top Right -->
-      <use href="#sakura-flower" transform="translate(1152, 42) scale(1.25)" fill="#F5A4BD" />
-      <use href="#sakura-flower" transform="translate(1176, 68) scale(1.0)" fill="#FAD3DF" />
-      <use href="#sakura-flower" transform="translate(1124, 58) scale(1.15)" fill="#E66F93" />
-      <use href="#sakura-flower" transform="translate(1100, 92) scale(1.3)" fill="#FAD3DF" />
-      <use href="#sakura-flower" transform="translate(1072, 68) scale(1.05)" fill="#FFF2F6" />
-      <use href="#sakura-flower" transform="translate(1042, 84) scale(1.2)" fill="#F5A4BD" />
-      <use href="#sakura-flower" transform="translate(1018, 122) scale(0.95)" fill="#E66F93" />
-      <use href="#sakura-flower" transform="translate(998, 86) scale(1.15)" fill="#FAD3DF" />
-      <use href="#sakura-flower" transform="translate(972, 42) scale(1.0)" fill="#F5A4BD" />
-      <use href="#sakura-flower" transform="translate(948, 96) scale(0.9)" fill="#FFF2F6" />
-      <use href="#sakura-flower" transform="translate(912, 98) scale(1.05)" fill="#F5A4BD" />
-      <use href="#sakura-flower" transform="translate(886, 95) scale(0.85)" fill="#FAD3DF" />
-      <use href="#sakura-flower" transform="translate(1092, 124) scale(1.1)" fill="#E66F93" />
-      <use href="#sakura-flower" transform="translate(1136, 108) scale(0.9)" fill="#FAD3DF" />
+      <!-- Soft background blossom volume -->
+      <circle cx="1150" cy="52" r="46" fill="#FAD2E0" opacity="0.7" />
+      <circle cx="1095" cy="84" r="40" fill="#F6B5CB" opacity="0.65" />
+      <circle cx="1028" cy="100" r="34" fill="#FAD2E0" opacity="0.6" />
+      <circle cx="965" cy="60" r="28" fill="#FFF0F5" opacity="0.65" />
+
+      <!-- Crisp Foreground Blossoms -->
+      <use href="#blossom" transform="translate(1168, 46) scale(1.4)" fill="#F398B4" />
+      <use href="#blossom" transform="translate(1136, 72) scale(1.2)" fill="#FAD3DF" />
+      <use href="#blossom" transform="translate(1182, 86) scale(1.1)" fill="#E3678D" />
+      <use href="#blossom" transform="translate(1106, 56) scale(1.3)" fill="#FFF2F6" />
+      <use href="#blossom" transform="translate(1098, 108) scale(1.35)" fill="#F398B4" />
+      <use href="#blossom" transform="translate(1062, 82) scale(1.15)" fill="#E3678D" />
+      <use href="#blossom" transform="translate(1030, 126) scale(1.1)" fill="#FAD3DF" />
+      <use href="#blossom" transform="translate(1004, 92) scale(1.25)" fill="#FFF2F6" />
+      <use href="#blossom" transform="translate(972, 46) scale(1.1)" fill="#F398B4" />
+      <use href="#blossom" transform="translate(946, 102) scale(1.0)" fill="#FAD3DF" />
+      <use href="#blossom" transform="translate(912, 106) scale(1.1)" fill="#E3678D" />
+      <use href="#blossom" transform="translate(880, 138) scale(0.95)" fill="#FAD3DF" />
+      <use href="#blossom" transform="translate(866, 98) scale(0.9)" fill="#FFF2F6" />
+      <use href="#blossom" transform="translate(1136, 128) scale(1.05)" fill="#FAD3DF" />
     </g>
 
-    <!-- Sakura Branch (Bottom Left Accent Framing) -->
+    <!-- Sakura Branch (Bottom Left Foreground) -->
     <g>
-      <path d="M-10,336 C55,318 112,298 168,308 C205,314 238,324 265,334" fill="none" stroke="#4B3439" stroke-width="6.5" stroke-linecap="round" />
-      <path d="M88,312 C112,286 138,274 168,266" fill="none" stroke="#4B3439" stroke-width="3.5" stroke-linecap="round" />
-      <use href="#sakura-flower" transform="translate(36, 326) scale(1.15)" fill="#FAD3DF" />
-      <use href="#sakura-flower" transform="translate(78, 314) scale(1.25)" fill="#F5A4BD" />
-      <use href="#sakura-flower" transform="translate(114, 290) scale(1.0)" fill="#E66F93" />
-      <use href="#sakura-flower" transform="translate(148, 272) scale(1.1)" fill="#FFF2F6" />
-      <use href="#sakura-flower" transform="translate(174, 308) scale(1.05)" fill="#F5A4BD" />
-      <use href="#sakura-flower" transform="translate(216, 318) scale(0.9)" fill="#FAD3DF" />
-      <use href="#sakura-flower" transform="translate(256, 330) scale(0.8)" fill="#E66F93" />
+      <path d="M-10,378 C64,354 128,334 196,348 C236,356 274,368 304,382" fill="none" stroke="#472F35" stroke-width="8" stroke-linecap="round" />
+      <path d="M98,350 C126,320 154,306 188,296" fill="none" stroke="#472F35" stroke-width="4" stroke-linecap="round" />
+      <use href="#blossom" transform="translate(38, 366) scale(1.3)" fill="#FAD3DF" />
+      <use href="#blossom" transform="translate(86, 352) scale(1.35)" fill="#F398B4" />
+      <use href="#blossom" transform="translate(128, 322) scale(1.1)" fill="#E3678D" />
+      <use href="#blossom" transform="translate(166, 302) scale(1.2)" fill="#FFF2F6" />
+      <use href="#blossom" transform="translate(194, 344) scale(1.15)" fill="#F398B4" />
+      <use href="#blossom" transform="translate(242, 358) scale(1.0)" fill="#FAD3DF" />
+      <use href="#blossom" transform="translate(286, 376) scale(0.9)" fill="#E3678D" />
     </g>
 
-    <!-- Drifting Sakura Petals -->
-    <g fill="#F49CB7">
-      <use href="#petal" x="850" y="130" class="petal-drift-1" />
-      <use href="#petal" x="980" y="145" class="petal-drift-2" />
-      <use href="#petal" x="760" y="175" class="petal-drift-3" />
-      <use href="#petal" x="1080" y="155" class="petal-drift-1" />
-      <use href="#petal" x="620" y="120" class="petal-drift-2" />
+    <!-- Gentle Drifting Petals -->
+    <g fill="#F295B2">
+      <use href="#falling-petal" x="865" y="140" class="drift-a" />
+      <use href="#falling-petal" x="1010" y="155" class="drift-b" />
+      <use href="#falling-petal" x="770" y="185" class="drift-c" />
+      <use href="#falling-petal" x="1105" y="165" class="drift-a" />
+      <use href="#falling-petal" x="640" y="135" class="drift-b" />
     </g>
 
-    <!-- Editorial Identity Block (Left Safe Sky Zone) -->
+    <!-- Frosted Washi Identity Card (High-Legibility Focal Panel) -->
     <g>
+      <rect x="48" y="48" width="516" height="232" rx="16" fill="#FFFFFF" fill-opacity="0.88" stroke="#E5C0CD" stroke-width="1.5" />
+      <rect x="55" y="55" width="502" height="218" rx="11" fill="none" stroke="#F4DFE7" stroke-width="1" />
+
       <!-- Hanko Stamp -->
-      <rect x="58" y="64" width="44" height="44" rx="7" fill="#C93B3B" />
-      <rect x="61.5" y="67.5" width="37" height="37" rx="4.5" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.85" />
-      <text x="80" y="93" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">Z7</text>
+      <rect x="76" y="76" width="50" height="50" rx="8" fill="#C93B3B" />
+      <rect x="80" y="80" width="42" height="42" rx="5.5" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.85" />
+      <text x="101" y="109" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">Z7</text>
 
       <!-- Name & Role -->
-      <text x="118" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="800" fill="#1B2436" letter-spacing="-0.4">Ahmad Zakky Nurfauzan</text>
-      <text x="118" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3B4963">Frontend &amp; Full-Stack Engineer  ·  Bandung Barat, Indonesia</text>
+      <text x="142" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#182234" letter-spacing="-0.4">Ahmad Zakky Nurfauzan</text>
+      <text x="142" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3B4963">Frontend &amp; Full-Stack Engineer  ·  Bandung Barat, ID</text>
 
-      <!-- Washi Mantra Pill -->
-      <rect x="58" y="138" width="414" height="38" rx="9" fill="#FFFFFF" fill-opacity="0.9" stroke="#E8C6D2" stroke-width="1.2" />
-      <use href="#sakura-flower" transform="translate(80, 157) scale(0.7)" fill="#E66F93" />
-      <text x="98" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#24324A">Make useful things, then make them delightful.</text>
+      <!-- Mantra Divider -->
+      <line x1="76" y1="148" x2="536" y2="148" stroke="#EDD7DF" stroke-width="1.2" />
 
-      <!-- Subtle Japanese Morning Tag -->
-      <text x="58" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#6B4453">桜の朝  ·  Building in public  ·  Java · JavaScript · Python</text>
+      <!-- Mantra -->
+      <use href="#blossom" transform="translate(88, 178) scale(0.8)" fill="#E3678D" />
+      <text x="108" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#24324A">Make useful things, then make them delightful.</text>
+
+      <!-- Core Focus Tags inside Card -->
+      <g transform="translate(76, 208)">
+        <rect x="0" y="0" width="128" height="32" rx="7" fill="#24324A" />
+        <text x="64" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Building in Public</text>
+
+        <rect x="138" y="0" width="144" height="32" rx="7" fill="#FCEEF3" stroke="#E8C2CF" stroke-width="1" />
+        <text x="210" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#8C2845">AI / ML &amp; Automation</text>
+
+        <rect x="292" y="0" width="168" height="32" rx="7" fill="#EEF4FA" stroke="#C8D8EA" stroke-width="1" />
+        <text x="376" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#24324A">Java · JS · Python · Blade</text>
+      </g>
     </g>
 
-    <!-- Subtle Outer Frame -->
-    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="17.5" ry="17.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="408.5" rx="19.5" ry="19.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
   </g>
 </svg>

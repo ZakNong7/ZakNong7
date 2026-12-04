@@ -1,31 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="presentation" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="presentation" aria-hidden="true">
   <defs>
-    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E5C5D0" stop-opacity="0" />
-      <stop offset="25%" stop-color="#D9A8B9" stop-opacity="0.75" />
-      <stop offset="46%" stop-color="#D9A8B9" stop-opacity="0.75" />
-      <stop offset="50%" stop-color="#D9A8B9" stop-opacity="0" />
-      <stop offset="54%" stop-color="#D9A8B9" stop-opacity="0.75" />
-      <stop offset="75%" stop-color="#D9A8B9" stop-opacity="0.75" />
-      <stop offset="100%" stop-color="#E5C5D0" stop-opacity="0" />
+    <linearGradient id="sakura-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5B7C6" stop-opacity="0" />
+      <stop offset="20%" stop-color="#E5B7C6" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#C93B3B" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#C93B3B" stop-opacity="0" />
+      <stop offset="55%" stop-color="#C93B3B" stop-opacity="0.75" />
+      <stop offset="80%" stop-color="#E5B7C6" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#E5B7C6" stop-opacity="0" />
     </linearGradient>
+    <g id="div-blossom">
+      <path d="M0,-12 C4,-11 5.5,-5 0,-1 C-5.5,-5 -4,-11 0,-12 Z" />
+      <path d="M0,-12 C4,-11 5.5,-5 0,-1 C-5.5,-5 -4,-11 0,-12 Z" transform="rotate(72)" />
+      <path d="M0,-12 C4,-11 5.5,-5 0,-1 C-5.5,-5 -4,-11 0,-12 Z" transform="rotate(144)" />
+      <path d="M0,-12 C4,-11 5.5,-5 0,-1 C-5.5,-5 -4,-11 0,-12 Z" transform="rotate(216)" />
+      <path d="M0,-12 C4,-11 5.5,-5 0,-1 C-5.5,-5 -4,-11 0,-12 Z" transform="rotate(288)" />
+      <circle cx="0" cy="0" r="2.2" fill="#C93B3B" />
+    </g>
   </defs>
 
-  <line x1="60" y1="18" x2="1140" y2="18" stroke="url(#div-line)" stroke-width="1.5" />
+  <line x1="40" y1="22" x2="1160" y2="22" stroke="url(#sakura-rule)" stroke-width="2" />
 
-  <!-- Centered 5-petal sakura blossom -->
-  <g transform="translate(600, 18)">
-    <g fill="#F29CB7">
-      <path d="M0,-10 C3.5,-9 5,-4 0,-1 C-5,-4 -3.5,-9 0,-10 Z" />
-      <path d="M0,-10 C3.5,-9 5,-4 0,-1 C-5,-4 -3.5,-9 0,-10 Z" transform="rotate(72)" />
-      <path d="M0,-10 C3.5,-9 5,-4 0,-1 C-5,-4 -3.5,-9 0,-10 Z" transform="rotate(144)" />
-      <path d="M0,-10 C3.5,-9 5,-4 0,-1 C-5,-4 -3.5,-9 0,-10 Z" transform="rotate(216)" />
-      <path d="M0,-10 C3.5,-9 5,-4 0,-1 C-5,-4 -3.5,-9 0,-10 Z" transform="rotate(288)" />
-    </g>
-    <circle cx="0" cy="0" r="2" fill="#C93B3B" />
-  </g>
-
-  <!-- Flanking subtle petals -->
-  <path d="M562,15 C565,16 565,20 561,21 C559,18 559,16 562,15 Z" fill="#F6B8CB" />
-  <path d="M638,15 C641,16 641,18 639,21 C635,20 635,16 638,15 Z" fill="#F6B8CB" />
+  <!-- Left & Right Accent Blossoms + Center Blossom -->
+  <use href="#div-blossom" transform="translate(550, 22) scale(0.7)" fill="#F7C6D6" />
+  <use href="#div-blossom" transform="translate(600, 22) scale(1.15)" fill="#F295B2" />
+  <use href="#div-blossom" transform="translate(650, 22) scale(0.7)" fill="#F7C6D6" />
 </svg>

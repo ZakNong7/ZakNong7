@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 186" width="440" height="186" role="img" aria-labelledby="t-panetra d-panetra">
+  <title id="t-panetra">panetra - Decision Intelligence Project</title>
+  <desc id="d-panetra">MILP decision intelligence system for perishable produce distribution centers, built with HTML and Python.</desc>
+  <defs>
+    <linearGradient id="bg-p" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9FB" />
+      <stop offset="100%" stop-color="#F8EDF2" />
+    </linearGradient>
+    <clipPath id="clip-p"><rect width="440" height="186" rx="14" /></clipPath>
+  </defs>
+  <g clip-path="url(#clip-p)">
+    <rect width="440" height="186" fill="url(#bg-p)" />
+    <!-- Subtle Top-Right Sakura Branch -->
+    <path d="M446,18 C416,28 390,42 364,48" fill="none" stroke="#472F35" stroke-width="3" stroke-linecap="round" opacity="0.32" />
+    <circle cx="412" cy="28" r="6" fill="#F295B2" opacity="0.45" />
+    <circle cx="390" cy="40" r="4.5" fill="#FAD3DF" opacity="0.65" />
+    <circle cx="366" cy="47" r="3.5" fill="#E3678D" opacity="0.45" />
+
+    <!-- Category Pill (Flagship Crimson) -->
+    <rect x="24" y="22" width="146" height="24" rx="6" fill="#C93B3B" />
+    <text x="97" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" letter-spacing="0.6">INNOVATION SUMMIT</text>
+
+    <!-- Repo Name -->
+    <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#182234">panetra</text>
+
+    <!-- Real Description (2 lines) -->
+    <text x="24" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3B4963">MILP decision intelligence system for</text>
+    <text x="24" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#3B4963">perishable produce distribution centers.</text>
+
+    <!-- Footer Divider & Stack -->
+    <line x1="24" y1="144" x2="416" y2="144" stroke="#EAD4DC" stroke-width="1" />
+    <circle cx="30" cy="164" r="5" fill="#E34C26" />
+    <text x="42" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#24324A">HTML · Python</text>
+    <text x="416" y="168" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#9E2A2A">Open repo</text>
+
+    <rect x="0.75" y="0.75" width="438.5" height="184.5" rx="13.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+  </g>
+</svg>

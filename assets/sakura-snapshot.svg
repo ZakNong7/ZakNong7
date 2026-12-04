@@ -1,63 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 176" width="920" height="176" role="img" aria-labelledby="snap-title snap-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="920" height="184" role="img" aria-labelledby="snap-title snap-desc">
   <title id="snap-title">GitHub Profile Snapshot for Ahmad Zakky Nurfauzan</title>
-  <desc id="snap-desc">237 contributions in the last year, 13 public repositories, 0 stars across featured work, and 0 followers.</desc>
+  <desc id="snap-desc">240 contributions in the last year, 19 public repositories, 6 core languages, and open to meaningful collaborations.</desc>
 
   <defs>
-    <linearGradient id="washi-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="washi-card" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFF9FB" />
-      <stop offset="100%" stop-color="#F8EFF3" />
+      <stop offset="100%" stop-color="#F7ECF1" />
     </linearGradient>
     <clipPath id="snap-clip">
-      <rect x="0" y="0" width="920" height="176" rx="14" ry="14" />
+      <rect x="0" y="0" width="920" height="184" rx="16" ry="16" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#snap-clip)">
-    <!-- Washi Paper Surface -->
-    <rect x="0" y="0" width="920" height="176" fill="url(#washi-bg)" />
+    <rect x="0" y="0" width="920" height="184" fill="url(#washi-card)" />
 
-    <!-- Subtle Mt. Fuji & Blossom Watermark on Bottom Right -->
-    <path d="M675,176 C725,152 765,112 794,76 L810,72 L826,76 C855,112 895,152 945,176 Z" fill="#324863" opacity="0.06" />
-    <path d="M794,76 L810,72 L826,76 C836,88 846,100 858,110 L832,102 L810,112 L788,102 L762,110 C774,100 784,88 794,76 Z" fill="#C93B3B" opacity="0.08" />
+    <!-- Subtle Mt. Fuji & Sun Watermark -->
+    <circle cx="845" cy="78" r="28" fill="#C93B3B" opacity="0.07" />
+    <path d="M670,184 C724,158 766,116 796,78 L812,73 L828,78 C858,116 900,158 954,184 Z" fill="#24324A" opacity="0.06" />
 
-    <!-- Inner Japanese Frame -->
-    <rect x="8" y="8" width="904" height="160" rx="10" fill="none" stroke="#EBD5DD" stroke-width="1.2" />
+    <!-- Inner Frame -->
+    <rect x="8" y="8" width="904" height="168" rx="11" fill="none" stroke="#EAD2DC" stroke-width="1.2" />
 
-    <!-- Header Row -->
-    <rect x="28" y="24" width="22" height="22" rx="4" fill="#C93B3B" />
-    <text x="39" y="39" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF">Z7</text>
-    <text x="60" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#9E2A2A" letter-spacing="0.8">PROFILE SNAPSHOT  ·  @ZAKNONG7</text>
-    <text x="892" y="40" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#5A6475">Bandung Barat, Indonesia</text>
+    <!-- Header -->
+    <rect x="28" y="24" width="24" height="24" rx="5" fill="#C93B3B" />
+    <text x="40" y="40" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">Z7</text>
+    <text x="64" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9E2A2A" letter-spacing="0.8">PROFILE SNAPSHOT  ·  @ZAKNONG7</text>
+    <text x="892" y="41" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4A5568">Bandung Barat, Indonesia</text>
 
-    <line x1="28" y1="58" x2="892" y2="58" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="28" y1="60" x2="892" y2="60" stroke="#EAD4DC" stroke-width="1" />
 
-    <!-- Metric 1 (Focal Stat) -->
-    <text x="36" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#1D2638">237</text>
-    <text x="36" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#3B4963">Contributions</text>
-    <text x="36" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C6778">Last 12 months</text>
+    <!-- Stat 1 (Primary Focal) -->
+    <text x="36" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#182234">240</text>
+    <text x="36" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Contributions</text>
+    <text x="36" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Recorded in the last year</text>
 
-    <line x1="248" y1="74" x2="248" y2="152" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="248" y1="76" x2="248" y2="158" stroke="#EAD4DC" stroke-width="1" />
 
-    <!-- Metric 2 -->
-    <text x="276" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#24324A">13</text>
-    <text x="276" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#3B4963">Public repositories</text>
-    <text x="276" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C6778">Web, tools, and games</text>
+    <!-- Stat 2 -->
+    <text x="276" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#24324A">19</text>
+    <text x="276" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Public repositories</text>
+    <text x="276" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Web, tools, research &amp; games</text>
 
-    <line x1="490" y1="74" x2="490" y2="152" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="490" y1="76" x2="490" y2="158" stroke="#EAD4DC" stroke-width="1" />
 
-    <!-- Metric 3 -->
-    <text x="518" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#24324A">0</text>
-    <text x="518" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#3B4963">Stars on featured work</text>
-    <text x="518" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C6778">0 followers on GitHub</text>
+    <!-- Stat 3 -->
+    <text x="518" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#24324A">6</text>
+    <text x="518" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Core languages</text>
+    <text x="518" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Java, JS, HTML, Kotlin, Blade, Py</text>
 
-    <line x1="726" y1="74" x2="726" y2="152" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="726" y1="76" x2="726" y2="158" stroke="#EAD4DC" stroke-width="1" />
 
-    <!-- Metric 4 -->
-    <text x="754" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#B83B5E">Open</text>
-    <text x="754" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#3B4963">Collaborations</text>
-    <text x="754" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#5C6778">Useful builds welcome</text>
+    <!-- Stat 4 -->
+    <text x="754" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#B83B5E">Open</text>
+    <text x="754" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Collaborations</text>
+    <text x="754" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Meaningful builds welcome</text>
 
-    <!-- Outer Border -->
-    <rect x="0.75" y="0.75" width="918.5" height="174.5" rx="13.5" ry="13.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
+    <rect x="0.75" y="0.75" width="918.5" height="182.5" rx="15.5" ry="15.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
   </g>
 </svg>
