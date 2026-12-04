@@ -43,11 +43,13 @@ const zaknong7 = {
 
 <img src="https://skillicons.dev/icons?i=java,javascript,html,kotlin,python,php,cpp&perline=7&theme=dark" alt="Languages and tools: Java, JavaScript, HTML, Kotlin, Python, PHP, C++" />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/sakura-stack.svg" width="100%" alt="Engineering stack across Web and Frontend, Core and Mobile, and AI/ML and Automation" />
 
 </div>
+
+<br/>
 
 <div align="center">
   <img src="./assets/sakura-divider.svg" width="100%" alt="" />
@@ -89,10 +91,10 @@ const zaknong7 = {
 
 | Project | Stack | Summary | Source |
 | :--- | :--- | :--- | :--- |
-| **cyber-log-evaluation** | `Python` | Cybersecurity dataset evaluation pipeline (JuTISI 2026) | [View code](https://github.com/ZakNong7/cyber-log-evaluation) |
-| **Airus** | `Java · Kotlin` | Android application built with Gradle | [View code](https://github.com/ZakNong7/Airus) |
-| **Bubble-binary** | `Java` | Bubble Sort and Binary Insertion Sort implementations | [View code](https://github.com/ZakNong7/Bubble-binary) |
-| **bullet-hell-greenfoot** | `Java` | 2D boss-fight bullet-hell game in Greenfoot | [View code](https://github.com/ZakNong7/bullet-hell-greenfoot) |
+| **cyber-log-evaluation** | `Python` | Cybersecurity dataset evaluation pipeline (JuTISI 2026) | [Repo](https://github.com/ZakNong7/cyber-log-evaluation) |
+| **Airus** | `Java/Kotlin` | Android application built with Gradle | [Repo](https://github.com/ZakNong7/Airus) |
+| **Bubble-binary** | `Java` | Bubble Sort and Binary Insertion Sort implementations | [Repo](https://github.com/ZakNong7/Bubble-binary) |
+| **bullet-hell-greenfoot** | `Java` | 2D boss-fight bullet-hell game in Greenfoot | [Repo](https://github.com/ZakNong7/bullet-hell-greenfoot) |
 
 </details>
 

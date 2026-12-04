@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 184" width="920" height="184" role="img" aria-labelledby="snap-title snap-desc">
   <title id="snap-title">GitHub Profile Snapshot for Ahmad Zakky Nurfauzan</title>
-  <desc id="snap-desc">240 contributions in the last year, 19 public repositories, 6 core languages, and open to meaningful collaborations.</desc>
+  <desc id="snap-desc">240+ contributions in the last year, 19 public repositories, 6 core languages, and open to meaningful collaborations.</desc>
 
   <defs>
     <linearGradient id="washi-card" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -31,7 +31,7 @@
     <line x1="28" y1="60" x2="892" y2="60" stroke="#EAD4DC" stroke-width="1" />
 
     <!-- Stat 1 (Primary Focal) -->
-    <text x="36" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#182234">240</text>
+    <text x="36" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#182234">240+</text>
     <text x="36" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Contributions</text>
     <text x="36" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Recorded in the last year</text>
 
@@ -47,14 +47,14 @@
     <!-- Stat 3 -->
     <text x="518" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#24324A">6</text>
     <text x="518" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Core languages</text>
-    <text x="518" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Java, JS, HTML, Kotlin, Blade, Py</text>
+    <text x="518" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4A5568">Java · JS · HTML · Kotlin · Python</text>
 
-    <line x1="726" y1="76" x2="726" y2="158" stroke="#EAD4DC" stroke-width="1" />
+    <line x1="714" y1="76" x2="714" y2="158" stroke="#EAD4DC" stroke-width="1" />
 
     <!-- Stat 4 -->
-    <text x="754" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#B83B5E">Open</text>
-    <text x="754" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Collaborations</text>
-    <text x="754" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Meaningful builds welcome</text>
+    <text x="740" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#B83B5E">Open</text>
+    <text x="740" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#24324A">Collaborations</text>
+    <text x="740" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4A5568">Meaningful projects</text>
 
     <rect x="0.75" y="0.75" width="918.5" height="182.5" rx="15.5" ry="15.5" fill="none" stroke="#E5C5D0" stroke-width="1.5" />
   </g>
