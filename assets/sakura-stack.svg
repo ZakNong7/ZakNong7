@@ -40,17 +40,17 @@
     <use href="#sb" transform="translate(744, 52) scale(0.9)" fill="#F398B4" />
     <use href="#sb" transform="translate(706, 48) scale(0.75)" fill="#FFF2F6" />
 
-    <!-- Sakura Branch (Bottom Left) -->
-    <path d="M-6,222 C44,210 88,202 132,214 C156,220 178,228 196,238" fill="none" stroke="#472F35" stroke-width="5" stroke-linecap="round" opacity="0.8" />
-    <use href="#sb" transform="translate(26, 214) scale(1.05)" fill="#FAD3DF" />
-    <use href="#sb" transform="translate(68, 206) scale(1.15)" fill="#F398B4" />
-    <use href="#sb" transform="translate(108, 210) scale(0.9)" fill="#E3678D" />
-    <use href="#sb" transform="translate(148, 222) scale(0.85)" fill="#FFF2F6" />
+    <!-- Sakura Sprig (Right Open Space Beside ML Eval, Safe From Text) -->
+    <path d="M926,170 C888,176 852,182 814,180 C796,179 782,176 770,172" fill="none" stroke="#472F35" stroke-width="4" stroke-linecap="round" opacity="0.78" />
+    <use href="#sb" transform="translate(894, 174) scale(1.05)" fill="#FAD3DF" />
+    <use href="#sb" transform="translate(856, 180) scale(1.1)" fill="#F398B4" />
+    <use href="#sb" transform="translate(816, 178) scale(0.9)" fill="#E3678D" />
+    <use href="#sb" transform="translate(778, 172) scale(0.75)" fill="#FFF2F6" />
 
-    <!-- Scattered Resting Petals -->
+    <!-- Scattered Resting Petals (In Clear Spaces Only) -->
     <use href="#sp" transform="translate(644, 34) rotate(35)" fill="#F398B4" opacity="0.75" />
     <use href="#sp" transform="translate(560, 42) rotate(-25)" fill="#FAD3DF" opacity="0.85" />
-    <use href="#sp" transform="translate(290, 218) rotate(50)" fill="#F398B4" opacity="0.65" />
+    <use href="#sp" transform="translate(744, 152) rotate(42)" fill="#F398B4" opacity="0.7" />
 
     <!-- Inner Japanese Washi Frame -->
     <rect x="8" y="8" width="904" height="222" rx="11" fill="none" stroke="#EAD2DC" stroke-width="1.2" />
@@ -132,7 +132,7 @@
     <g transform="translate(640, 74)">
       <use href="#sb" transform="translate(10, 10) scale(0.82)" fill="#E3678D" />
       <text x="28" y="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#182234">AI / ML &amp; Automation</text>
-      <text x="0" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#4A5568">Optimization &amp; dataset evaluation</text>
+      <text x="0" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#4A5568">Optimization &amp; ML pipelines</text>
 
       <!-- Row 1 Badges -->
       <g transform="translate(0, 52)">
